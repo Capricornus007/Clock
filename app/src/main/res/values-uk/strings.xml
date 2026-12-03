@@ -799,4 +799,9 @@
     <string name="cover_screen_dialog_title">Показувати будильники на зовнішньому дисплеї</string>
     <string name="cover_screen_dialog_text">На деяких телефонах-розкладачках будильник не відображається на зовнішньому дисплеї, коли телефон закритий — надходить лише сповіщення.\n\nДозвіл «Показувати поверх інших додатків» дає цьому додатку змогу відкривати екран будильника на зовнішньому дисплеї, навіть коли телефон закритий. Таким чином Ви зможете відкласти або вимкнути будильник, не відкриваючи телефон.\n\nНатисніть на цю картку, щоб перейти до системних налаштувань, а потім знайдіть цей додаток у списку, щоб надати або скасувати такий дозвіл.</string>
     <string name="slide_zone_height_title">Висота зони ковзання</string>
+    <string name="seconds_only"><xliff:g example="44" id="seconds">%1$02d</xliff:g></string>
+    <string name="next_alarm_time_2"><xliff:g example="2 days" id="DAYS">%1$s</xliff:g></string>
+    <string name="next_alarm_time_3"><xliff:g example="2 hours" id="HOURS">%2$s</xliff:g></string>
+    <string name="next_alarm_time_5"><xliff:g example="2 minutes" id="MINUTES">%3$s</xliff:g></string>
+    <string name="timer_add_remove_custom_time">%s</string>
 </resources>

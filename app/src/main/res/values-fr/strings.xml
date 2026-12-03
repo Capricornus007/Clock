@@ -788,4 +788,9 @@
     <string name="display_date_uppercase_title">Afficher la date en majuscules</string>
     <string name="date_and_next_alarm_size_title">Taille de la date et de la prochaine alarme</string>
     <string name="slide_zone_height_title">Hauteur de la zone de glissement</string>
+    <string name="seconds_only"><xliff:g example="44" id="seconds">%1$02d</xliff:g></string>
+    <string name="next_alarm_time_2"><xliff:g example="2 days" id="DAYS">%1$s</xliff:g></string>
+    <string name="next_alarm_time_3"><xliff:g example="2 hours" id="HOURS">%2$s</xliff:g></string>
+    <string name="next_alarm_time_5"><xliff:g example="2 minutes" id="MINUTES">%3$s</xliff:g></string>
+    <string name="timer_add_remove_custom_time">%s</string>
 </resources>

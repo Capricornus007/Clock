@@ -789,4 +789,9 @@
     <string name="city_digital_clock_size_title">Velikost digitálních hodin měst</string>
     <string name="city_analog_clock_size_title">Velikost analogových hodin měst</string>
     <string name="slide_zone_height_title">Výška posuvné zóny</string>
+    <string name="seconds_only"><xliff:g example="44" id="seconds">%1$02d</xliff:g></string>
+    <string name="next_alarm_time_2"><xliff:g example="2 days" id="DAYS">%1$s</xliff:g></string>
+    <string name="next_alarm_time_3"><xliff:g example="2 hours" id="HOURS">%2$s</xliff:g></string>
+    <string name="next_alarm_time_5"><xliff:g example="2 minutes" id="MINUTES">%3$s</xliff:g></string>
+    <string name="timer_add_remove_custom_time">%s</string>
 </resources>

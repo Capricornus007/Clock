@@ -751,4 +751,22 @@
     <string name="dnd_dialog_title">勿扰模式</string>
     <string name="dnd_dialog_text">此权限允许应用在闹钟响起时自动关闭勿扰模式。\n\n我们建议启用此功能，以免您醒来后错过重要来电或消息。</string>
     <string name="slide_zone_height_title">滑坡区高度</string>
+    <string name="seconds_only">%1$02d</string>
+    <string name="next_alarm_time_2">%1$s</string>
+    <string name="next_alarm_time_3">%2$s</string>
+    <string name="next_alarm_time_5">%3$s</string>
+    <string name="timer_add_remove_custom_time">%s</string>
+    <string name="autoplay_ringtone_title">选中后自动播放</string>
+    <string name="display_date_and_next_alarm_uppercase_title">日期与下次闹钟使用大写</string>
+    <string name="display_date_uppercase_title">日期使用大写</string>
+    <string name="date_size_title">日期大小</string>
+    <string name="date_and_next_alarm_size_title">日期与下次闹钟大小</string>
+    <string name="city_name_size_title">城市名称大小</string>
+    <string name="city_difference_time_size_title">城市时差大小</string>
+    <string name="city_note_size_title">城市备注大小</string>
+    <string name="city_digital_clock_size_title">城市数字时钟大小</string>
+    <string name="city_analog_clock_size_title">城市模拟时钟大小</string>
+    <string name="cover_screen_permission_title">在封面屏幕显示闹钟</string>
+    <string name="cover_screen_dialog_title">在封面屏幕显示闹钟</string>
+    <string name="cover_screen_dialog_text">在某些翻盖手机上，手机合起来时闹钟画面不会显示在封面屏幕，只会收到通知。\n\n“显示在其他应用上层”权限可让应用在手机合起来时于封面屏幕打开闹钟画面，让你不必打开手机就能贪睡或关闭闹钟。\n\n点一下这张卡片打开系统设置，然后在列表中找到本应用以允许或撤销权限。</string>
 </resources>
