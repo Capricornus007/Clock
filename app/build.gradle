@@ -35,7 +35,11 @@ android {
         }
     }
 
-    def commitNumber = 0
+    // 上游寫死 0（它不發 nightly）；本 fork 每次 push 都要有遞增的 nightly 號，
+    // 讓 Obtainx 能穩定追 nightly-<N> tag。用 commit 總數，pure deterministic。
+    def commitNumber = providers.exec {
+        commandLine('git', 'rev-list', '--count', 'HEAD')
+    }.standardOutput.asText.get().trim() ?: '0' 
 
     def buildCommit = providers.exec {
         commandLine('git', 'rev-parse', '--short=7', 'HEAD')
